@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                /* Versão do JavaScript que será gerada */
+    "module": "CommonJS",               /* Sistema de módulos (padrão do Node.js) */
+    "outDir": "./dist",                 /* Onde o código JS compilado será salvo */
+    "rootDir": "./src",                 /* Onde está nosso código fonte TS */
+    "strict": true,                     /* Habilita todas as checagens de tipo estritas */
+    "esModuleInterop": true,            /* Melhora a compatibilidade entre módulos */
+    "skipLibCheck": true,               /* Pula a verificação de tipos de arquivos de declaração */
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"],              /* Quais arquivos o TS deve compilar */
+  "exclude": ["node_modules"]           /* Quais pastas ele deve ignorar */
+}
